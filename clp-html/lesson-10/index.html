@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:title" content="ページタイトル" />
+    <meta property="og:description" content="ページの説明" />
+    <meta property="og:image" content="https://example.com/image.jpg" />
+    <meta property="og:url" content="https://example.com/" />
+    <script>
+      /*Google タグマネージャー スクリプト*/
+    </script>
+    <link rel="canonical" href="https://example.com/page/" />
+    <meta name="robots" content="index, follow" />
+    <title>HTMLの基礎</title>
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <form action="/contact" method="post">
+        <label for="name">名前（テキスト）</label><br />
+        <input type="text" name="name" placeholder="田中 太郎" /><br />
+
+        <label for="email">メールアドレス</label><br />
+        <input type="email" name="email" placeholder="abc@jp.com" /><br />
+
+        <label for="contact">お問い合わせ種別（ドロップダウン）</label><br />
+        <select name="contact">
+          <option value="mac">Mac</option>
+          <option value="windows">Windows</option></select
+        ><br />
+
+        <label for="message">メッセージ（複数行）</label><br />
+        <textarea name="message" rows="10" placeholder="こんにちは。"></textarea>
+        <button type="submit">送信</button>
+        <button type="reset">リセット</button>
+      </form>
+    </main>
+    <footer></footer>
+  </body>
+</html>
